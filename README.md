@@ -1,10 +1,10 @@
-# screenshot-zwischenablage
+# mac-screenshot-clipboard
 
-Kleines Skript für macOS: Screenshots (`⌘⇧3`, `⌘⇧4`) landen in der Zwischenablage statt als Datei.
+Small macOS script: screenshots (`⌘⇧3`, `⌘⇧4`) go to the clipboard instead of being saved as files.
 
 ```bash
-./screenshot-ziel.sh zwischenablage   # Screenshot -> Zwischenablage
-./screenshot-ziel.sh datei            # Screenshot -> Datei (Standard)
+./screenshot-target.sh clipboard   # screenshot -> clipboard
+./screenshot-target.sh file        # screenshot -> file (default)
 ```
 
-Hinweis: Neuere macOS-Versionen (getestet mit 27) lesen den Schlüssel `target-screenshot`, ältere `target`. Das Skript setzt beide.
+Note: newer macOS versions (tested on 27) read the `target-screenshot` key, older ones read `target`. The script sets both.
